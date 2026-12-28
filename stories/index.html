@@ -19,9 +19,10 @@ button:focus-visible,a:focus-visible{outline:3px solid #e9a58a;outline-offset:2p
 </head>
 <body>
 <style>
-header{background:#fbe0d4;color:#433f51;padding:36px 0 30px}
+header{background:#fbe0d4;color:#433f51;padding:20px 0 30px}
 h1{margin:0;font-size:clamp(32px,6vw,48px);line-height:1.08;font-weight:700;letter-spacing:-1px}
 header p{margin:12px 0 0;max-width:62ch}
+.zak{display:flex;gap:8px;margin-bottom:22px}.zak a{padding:10px 18px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;color:#433f51;border:1px solid #a07f72}.zak a[aria-current]{background:#fff;border-color:#fff}
 #mies{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}#mies b,#mies span{padding:10px 16px;border-radius:12px;font-size:15px}#mies b{background:#433f51;color:#fff;font-weight:600}#mies span{border:1px dashed #a07f72;color:#6b4a3d}
 #cal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:24px}
 #cal b{font-size:13px;font-weight:600;color:#6b4a3d;padding-left:4px}
@@ -33,6 +34,7 @@ header p{margin:12px 0 0;max-width:62ch}
 @media(max-width:760px){#cal{gap:5px}#cal a{min-height:58px;padding:6px;align-items:center}#cal a i{flex-direction:column;align-items:center;gap:0;font-size:18px}#cal a small{font-size:12px}#cal a span{display:none}#cal b{text-align:center;padding:0}}
 </style>
 <header><div class="in">
+<nav class="zak" aria-label="Zakładki"><a href="../">Pacjenci</a><a href="./" aria-current="page">Stories</a></nav>
 <h1>Stories besure</h1>
 <div id="mies" role="group" aria-label="Miesiące"><b aria-current="true">Styczeń 2027</b><span>Luty, w planie</span><span>Marzec, w planie</span></div>
 <p>Wybierz dzień. Raz jest jedna klatka, raz kilka, i prawie każdy dzień ma inną formę. Tłem są Wasze zdjęcia. Same wybierzcie, która je zrobi albo nagra tekst. Zrób takie, jak w opisie, i wklej na nie napisy spod kafelka. Coś zmienić? Dopisz uwagę pod kafelkiem.</p>
